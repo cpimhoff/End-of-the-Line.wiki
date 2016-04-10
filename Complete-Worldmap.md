@@ -1,1 +1,1 @@
-![MAP](http://s536.photobucket.com/user/Kentilan/media/sonicstuff/SonicAdventure2_map.png.html)
+![MAP](http://i536.photobucket.com/albums/ff327/Kentilan/sonicstuff/SonicAdventure2_map.png)
